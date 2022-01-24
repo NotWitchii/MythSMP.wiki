@@ -2,7 +2,7 @@
 Welcome to the official MythSMP Wiki where you are able to find all information regarding the MythSMP.
 
 ## Table Of Contents
-* Rules & Information
+* [Rules and Information](https://github.com/NotWitchii/MythSMP/wiki/Rules-&-Information)
 * Limitations
 * Lore
 * Hierarchy
